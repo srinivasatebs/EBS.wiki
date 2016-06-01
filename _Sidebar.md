@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/srinivasatebs/EBS/wiki)
 
-**** Getting Started with Admin Module **
+**Getting Started with Admin Module**
 
 * [User Group Security](https://github.com/srinivasatebs/EBS/wiki/User-Group-Security)
 * [User Security](https://github.com/srinivasatebs/EBS/wiki/User-Security)
